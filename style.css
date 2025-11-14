@@ -1,0 +1,54 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #ffffff;
+  text-align: center;
+  margin: 20px;
+}
+
+h1 {
+  margin-bottom: 25px;
+}
+
+.table {
+  display: grid;
+  grid-template-columns: repeat(18, 60px);
+  grid-gap: 5px;
+  justify-content: center;
+  margin-bottom: 25px;
+}
+
+.element {
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 8px 0;
+  font-size: 13px;
+  font-weight: bold;
+  color: #000;
+  text-align: center;
+}
+
+.element small {
+  display: block;
+  font-size: 10px;
+  margin-top: 4px;
+}
+
+.alkali     { background:#ff9fb2; }
+.alkaline   { background:#ffde9f; }
+.transition { background:#f7e27b; }
+.postmetal  { background:#9fe3ff; }
+.metalloid  { background:#b3f7a8; }
+.nonmetal   { background:#a8f7e6; }
+.halogen    { background:#7ad9ff; }
+.noble      { background:#a4bfff; }
+.lanth      { background:#e2b4ff; }
+.act        { background:#f5a8ff; }
+
+
+.lanth-row, .act-row {
+  display: grid;
+  grid-template-columns: repeat(15, 60px);
+  grid-gap: 5px;
+  justify-content: center;
+}
+
